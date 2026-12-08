@@ -1,2 +1,2 @@
 # Authorized ad sellers for apps by Aarojklei75.
-# AppLovin lines go here once the account is set up.
+google.com, pub-3816856671852308, DIRECT, f08c47fec0942fa0
