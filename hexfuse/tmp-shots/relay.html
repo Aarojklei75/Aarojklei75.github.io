@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><script>
+(async () => {
+  const buf = await (await fetch('5-home.png')).arrayBuffer();
+  parent.postMessage({name: '5-home.png', buf}, 'https://appstoreconnect.apple.com', [buf]);
+  parent.postMessage({done: true}, 'https://appstoreconnect.apple.com');
+})();
+</script>
