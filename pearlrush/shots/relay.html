@@ -1,9 +1,0 @@
-<!doctype html><meta charset="utf-8"><script>
-(async () => {
-  for (const i of [0,1,2,3,4]) {
-    const buf = await (await fetch('s' + i + '.jpg')).arrayBuffer();
-    parent.postMessage({name: 'pearlrush_' + (i + 1) + '.jpg', buf}, 'https://appstoreconnect.apple.com', [buf]);
-  }
-  parent.postMessage({done: true}, 'https://appstoreconnect.apple.com');
-})();
-</script>
