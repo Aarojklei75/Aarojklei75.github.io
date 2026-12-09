@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><script>
+(async () => {
+  const names = ['1-chain.png','2-mid.png','3-daily.png','4-over.png','5-home.png'];
+  for (const name of names) {
+    const buf = await (await fetch(name)).arrayBuffer();
+    parent.postMessage({name, buf}, 'https://appstoreconnect.apple.com', [buf]);
+  }
+  parent.postMessage({done: true}, 'https://appstoreconnect.apple.com');
+})();
+</script>
