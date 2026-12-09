@@ -1,4 +1,0 @@
-<!doctype html><script>
-const f=new URLSearchParams(location.search).get('f');
-fetch(f).then(r=>r.arrayBuffer()).then(b=>{ parent.postMessage({f, shot:b}, 'https://appstoreconnect.apple.com'); });
-</script>
